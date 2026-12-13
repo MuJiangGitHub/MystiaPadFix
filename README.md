@@ -106,3 +106,17 @@ The game executable, data and saves are not patched on disk. On the original tes
 ## License and disclaimer
 
 MIT. See [LICENSE](LICENSE). This repository contains only the independently written patch script and documentation, not proprietary game binaries, game assets, save files or Unity source code. All game and platform names belong to their respective owners. Not affiliated with the developers of Touhou Mystia's Izakaya, Unity, Valve, Microsoft or Flydigi. Use at your own risk.
+
+---
+
+## A Note from the Author
+
+This project came out of **less than two hours of conversation with ChatGPT in its regular Chat mode**.
+
+Throughout the process, all I did was run the commands provided by GPT, share information about my setup, and report the test results. In less than two hours, the problem was completely resolved — with what I believe is a lasting solution.
+
+The idea that an ordinary person like me could fix a bug in a game, however small, would have seemed unimaginable to me before the rise of AI. Especially considering how much technical stuff we analyzed that I barely understood myself. 🤣
+
+The AI era really has made things easier for many people. It allows more of us to experience the benefits of technology firsthand and tackle problems we previously wouldn't have known how to approach.
+
+That's also one of the reasons I decided to open-source this project. Hopefully, it will help other players experiencing the same issue.
