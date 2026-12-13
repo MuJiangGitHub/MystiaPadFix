@@ -1,0 +1,6 @@
+.DS_Store
+*.dylib
+*.log
+*.memory
+Mystia.setting
+Mystia.binding
